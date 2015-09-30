@@ -21,7 +21,7 @@ If you intend to develop and follow what other do, it is a (very recommended) go
 Specific instructions on how to install and use them should be in the README of each repository (if not, do complain). The flow is the following:
 
 - CMSSW code (The technical documentation is not yet ready (September 2015)): 
- - the [Framework](https://github.com/cp3-llbb/Framework) is the core of the code, it transforms MINIAOD objects into non-flat ROOT trees containing the reconstruced leptons, MET, (b)jet, and more. It applies the high-level corrections needed by everyone (leptons SF, JES, JEC, etc.) and also constructs some more high-level objects (dileptons). It can be run stand-alone, but is intended to be used with an analysis (see below)
+ - the [Framework](https://github.com/cp3-llbb/Framework) is the core of the code, it transforms MINIAOD objects into non-flat ROOT trees containing the reconstruced leptons, MET, (b)jet, and more. It applies the high-level corrections needed by everyone (leptons SF, JES, JEC, etc.) and also constructs some more high-level objects (dileptons). It can be run stand-alone, but is intended to be used with an analysis (see below). The technical documentation is laying in [cp3-llbb.github.io](http://cp3-llbb.github.io)
  - the analyses ([HHAnalysis](https://github.com/cp3-llbb/HHAnalysis), [TTAnalysis](https://github.com/cp3-llbb/TTAnalysis), [ZAAnalysis](https://github.com/cp3-llbb/ZAAnalysis)) are CMSSW plugins. The intent of these is to run the framework and gather more info in the trees specific to each analysis (MC truth, reconstruction of the top, the Higgs boson, the Z boson). Except if you want to produce very basic control plots, this is probably what you want to run. If you want to add your own analysis repository please contact someone from the [owner team](https://github.com/orgs/cp3-llbb/teams/owners).
 
 - using the grid:
@@ -32,5 +32,5 @@ Specific instructions on how to install and use them should be in the README of 
 
 - produce some plots:
  - now that you have trees you can make plots. You can use your own code to do so, but given some trees are quite big, we have some utilities to help
- - [CommonTools](https://github.com/cp3-llbb/CommonTools) contain helpers, in particular [plotUtils](https://github.com/cp3-llbb/CommonTools/tree/master/plotUtils) is here to mass-produce histogram files
+ - [CommonTools](https://github.com/cp3-llbb/CommonTools) contain helpers, in particular [histFactory](https://github.com/cp3-llbb/CommonTools/tree/master/histFactory) is here to mass-produce histogram files
  - now that you have histogram files for all your samples, [plotIt](https://github.com/cp3-llbb/plotIt) is a nice utility to stack them and display them in the latest recommended CMS style
